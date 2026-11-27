@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Museum of Mita</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-decor">✿</div>
+
+  <!-- PEMBUKA -->
+  <section class="intro" id="intro">
+    <div class="intro-card">
+      <span class="small-label">A SPECIAL DAY FOR SOMEONE SPECIAL</span>
+
+      <div class="bow">🎀</div>
+
+      <h1>A Little<br><em>Something</em> for You</h1>
+
+      <p>Made with love, just for Mita ♡</p>
+
+      <button id="openBtn">Open Your Gift ♡</button>
+
+      <span class="intro-bottom">A little surprise awaits...</span>
+    </div>
+  </section>
+
+  <main id="mainContent" class="hidden">
+
+    <!-- HERO -->
+    <section class="hero">
+      <span class="eyebrow">THE DAY WE CELEBRATE YOU</span>
+
+      <h1>Happy Birthday,<br><em>Mita!</em></h1>
+
+      <div class="flower">✿</div>
+
+      <p>
+        Twenty looks beautiful on you.
+        May this new chapter be filled with lovely things.
+      </p>
+
+      <div class="age-number" id="ageNumber">1</div>
+      <span class="age-label">A NEW CHAPTER BEGINS</span>
+
+      <button class="scroll-btn" data-target="memories">
+        Scroll to explore ↓
+      </button>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="memories section" id="memories">
+      <span class="eyebrow">CHAPTER ONE</span>
+      <h2>Little Moments,<br><em>Big Memories.</em></h2>
+
+      <p class="section-desc">
+        Some moments are simple, but become special
+        because we spend them with the right people.
+      </p>
+
+      <div class="gallery" id="gallery"></div>
+
+      <p class="gallery-note">A collection of little memories ♡</p>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="message section">
+      <span class="eyebrow">CHAPTER TWO</span>
+      <h2>Ada surat nich<br><em>untuk mu hehehe...</em></h2>
+
+      <div class="letter">
+        <div class="letter-top">♡ A LITTLE NOTE FOR MITA ♡</div>
+        <div id="letterContent"></div>
+        <div class="letter-sign" id="signature"></div>
+        <div class="letter-flower">✿</div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing section">
+      <div class="closing-flower">❀</div>
+
+      <span class="eyebrow">THE FINAL CHAPTER</span>
+
+      <h2>Happy Birtdayy<br><em>Mita!!!</em></h2>
+
+      <p>
+        I hope life treats you gently,
+        and may you always find reasons to smile.
+      </p>
+
+      <div class="closing-line"></div>
+
+      <h3>With lots of love ♡</h3>
+      <p id="closingName"></p>
+
+      <span class="footer">DI BUAT SPESIAL UNTUK MITA  · 27-11-2026</span>
+    </section>
+
+  </main>
+
+  <audio id="bgm" src="musik.mp3" loop></audio>
+
+  <button id="musicBtn" class="music-btn hidden">♫</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
